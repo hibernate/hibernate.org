@@ -14,5 +14,4 @@ jobs:
     uses: hibernate/.github/.github/workflows/publish-project.yml@main
     with:
       operation: Website
-    secrets:
-      HIBERNATE_PUBLISHING_REQUESTER_APP_PRIVATE_KEY: ${{ secrets.HIBERNATE_PUBLISHING_REQUESTER_APP_PRIVATE_KEY }}
+    secrets: inherit
